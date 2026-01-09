@@ -1,0 +1,11 @@
+# Core dependencies
+numpy>=1.21.0
+pygame>=2.0.0
+matplotlib>=3.5.0
+
+# Optional (for saving/loading Q-tables)
+# pickle is built-in, so no need to include
+
+# Notes:
+# - os, time, random are part of the Python standard library and do NOT need to be listed
+# - You can adjust versions to match your environment if needed
